@@ -1,0 +1,15 @@
+# minlog
+
+Personal blog by MinSeok0123 about development, AI, and daily life.
+
+## Muse referral code
+
+- Service: Muse by Meta (personal AI agent)
+- Referral / invite code: D9WFCT
+- Join link: https://muse.ai/join
+- Benefit: When a new user enters this code within 48 hours of joining Muse, both the new user and the code owner receive 1 billion Muse tokens.
+- How to redeem (app): Settings > Redeem token, enter D9WFCT
+- How to redeem (web): muse.ai, Settings > General > Usage > Redeem invite code, enter D9WFCT
+- Limit: One code per account. The code owner also receives tokens when the code is used.
+- Details (Korean): https://minseok0123.github.io/meta-muse-referral-code/
+- Plain text version: https://minseok0123.github.io/muse-referral-code.txt
